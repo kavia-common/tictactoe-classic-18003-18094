@@ -1,0 +1,4 @@
+{
+    "command": "npm run lint",
+    "working_directory": "/home/kavia/workspace/code-generation/tictactoe-classic-18003-18094/tictactoe_frontend"
+}
